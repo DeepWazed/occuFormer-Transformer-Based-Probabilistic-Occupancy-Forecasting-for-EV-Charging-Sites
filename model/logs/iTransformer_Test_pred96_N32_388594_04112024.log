@@ -1,0 +1,141 @@
+Mon Nov  4 07:51:10 PM CET 2024
+gpu-v100-2
+/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch
+[I 2024-11-04 19:51:19,315] Using an existing study with name 'test_iTransformer_neighborhoodiTransformerStudy720_360' instead of creating a new one.
+Starting Optuna experiments
+Use GPU: cuda:0
+train 11139
+val 1407
+test 3149
+	iters: 100, epoch: 1 | loss: 0.2488124
+	speed: 0.6857s/iter; left time: 1125.2902s
+Epoch: 1 cost time: 117.1066586971283
+Epoch: 1, Steps: 174 | Train Loss: 0.2999500 Vali Loss: 0.2085282 Test Loss: 0.2978981
+Validation loss decreased (inf --> 0.208528).  Saving model ...
+Updating learning rate to 4.514145609966511e-05
+	iters: 100, epoch: 2 | loss: 0.2252386
+	speed: 8.2425s/iter; left time: 12091.8195s
+Epoch: 2 cost time: 116.22646021842957
+Epoch: 2, Steps: 174 | Train Loss: 0.2214197 Vali Loss: 0.1890866 Test Loss: 0.3373000
+Validation loss decreased (0.208528 --> 0.189087).  Saving model ...
+Updating learning rate to 2.2570728049832555e-05
+	iters: 100, epoch: 3 | loss: 0.1911024
+	speed: 8.2624s/iter; left time: 10683.3080s
+Epoch: 3 cost time: 117.5621268749237
+Epoch: 3, Steps: 174 | Train Loss: 0.1944683 Vali Loss: 0.1925425 Test Loss: 0.3605303
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.1285364024916277e-05
+	iters: 100, epoch: 4 | loss: 0.1913286
+	speed: 8.3103s/iter; left time: 9299.2031s
+Epoch: 4 cost time: 116.7443835735321
+Epoch: 4, Steps: 174 | Train Loss: 0.1860909 Vali Loss: 0.1983022 Test Loss: 0.3698476
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 5.642682012458139e-06
+	iters: 100, epoch: 5 | loss: 0.1611608
+	speed: 8.2827s/iter; left time: 7827.1261s
+Epoch: 5 cost time: 117.05492234230042
+Epoch: 5, Steps: 174 | Train Loss: 0.1829676 Vali Loss: 0.2021144 Test Loss: 0.3764080
+EarlyStopping counter: 3 out of 3
+Early stopping
+val 1407
+[I 2024-11-04 21:00:28,755] Trial 21 finished with value: 0.18966062366962433 and parameters: {'attention_type': 'flow', 'learning_rate': 4.514145609966511e-05, 'd_model': 512, 'n_heads': 16, 'd_layers': 5, 'dropout': 0.11549007998447319, 'batch_size': 64, 'label_len': 720, 'pred_len': 336}. Best is trial 13 with value: 0.17428986728191376.
+Use GPU: cuda:0
+train 11139
+val 1407
+test 3149
+	iters: 100, epoch: 1 | loss: 0.2388713
+	speed: 0.5569s/iter; left time: 913.8757s
+Epoch: 1 cost time: 94.99992084503174
+Epoch: 1, Steps: 174 | Train Loss: 0.3028528 Vali Loss: 0.2205367 Test Loss: 0.3206784
+Validation loss decreased (inf --> 0.220537).  Saving model ...
+Updating learning rate to 0.00018420492315157644
+	iters: 100, epoch: 2 | loss: 0.2398850
+	speed: 8.0898s/iter; left time: 11867.7537s
+Epoch: 2 cost time: 92.70152568817139
+Epoch: 2, Steps: 174 | Train Loss: 0.2490096 Vali Loss: 0.2077900 Test Loss: 0.3176544
+Validation loss decreased (0.220537 --> 0.207790).  Saving model ...
+Updating learning rate to 9.210246157578822e-05
+	iters: 100, epoch: 3 | loss: 0.2337121
+	speed: 7.7509s/iter; left time: 10021.9680s
+Epoch: 3 cost time: 92.2696738243103
+Epoch: 3, Steps: 174 | Train Loss: 0.2324228 Vali Loss: 0.1934438 Test Loss: 0.3075070
+Validation loss decreased (0.207790 --> 0.193444).  Saving model ...
+Updating learning rate to 4.605123078789411e-05
+	iters: 100, epoch: 4 | loss: 0.2151735
+	speed: 7.7324s/iter; left time: 8652.5760s
+Epoch: 4 cost time: 92.42344403266907
+Epoch: 4, Steps: 174 | Train Loss: 0.2240877 Vali Loss: 0.1916328 Test Loss: 0.3221366
+Validation loss decreased (0.193444 --> 0.191633).  Saving model ...
+Updating learning rate to 2.3025615393947054e-05
+	iters: 100, epoch: 5 | loss: 0.1924690
+	speed: 7.6806s/iter; left time: 7258.1725s
+Epoch: 5 cost time: 91.82276797294617
+Epoch: 5, Steps: 174 | Train Loss: 0.2207680 Vali Loss: 0.1904632 Test Loss: 0.3221970
+Validation loss decreased (0.191633 --> 0.190463).  Saving model ...
+Updating learning rate to 1.1512807696973527e-05
+	iters: 100, epoch: 6 | loss: 0.2105870
+	speed: 7.9147s/iter; left time: 6102.2097s
+Epoch: 6 cost time: 94.91069293022156
+Epoch: 6, Steps: 174 | Train Loss: 0.2191125 Vali Loss: 0.1876912 Test Loss: 0.3196052
+Validation loss decreased (0.190463 --> 0.187691).  Saving model ...
+Updating learning rate to 5.756403848486764e-06
+	iters: 100, epoch: 7 | loss: 0.2116798
+	speed: 8.0685s/iter; left time: 4816.9197s
+Epoch: 7 cost time: 93.93146514892578
+Epoch: 7, Steps: 174 | Train Loss: 0.2182134 Vali Loss: 0.1885516 Test Loss: 0.3229339
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 2.878201924243382e-06
+	iters: 100, epoch: 8 | loss: 0.2843570
+	speed: 7.8871s/iter; left time: 3336.2325s
+Epoch: 8 cost time: 95.06059265136719
+Epoch: 8, Steps: 174 | Train Loss: 0.2179064 Vali Loss: 0.1877516 Test Loss: 0.3206222
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 1.439100962121691e-06
+	iters: 100, epoch: 9 | loss: 0.1957472
+	speed: 8.1280s/iter; left time: 2023.8836s
+Epoch: 9 cost time: 94.9860770702362
+Epoch: 9, Steps: 174 | Train Loss: 0.2178357 Vali Loss: 0.1877074 Test Loss: 0.3211111
+EarlyStopping counter: 3 out of 3
+Early stopping
+val 1407
+[I 2024-11-04 22:59:34,365] Trial 25 finished with value: 0.18798044323921204 and parameters: {'attention_type': 'flow', 'learning_rate': 0.00018420492315157644, 'd_model': 128, 'n_heads': 16, 'd_layers': 3, 'dropout': 0.33296600909410784, 'batch_size': 64, 'label_len': 720, 'pred_len': 336}. Best is trial 13 with value: 0.17428986728191376.
+Use GPU: cuda:0
+train 11139
+val 1407
+test 3149
+	iters: 100, epoch: 1 | loss: 0.2023352
+	speed: 0.9253s/iter; left time: 1518.4092s
+Epoch: 1 cost time: 159.49962425231934
+Epoch: 1, Steps: 174 | Train Loss: 0.2206570 Vali Loss: 0.2216678 Test Loss: 0.2748957
+Validation loss decreased (inf --> 0.221668).  Saving model ...
+Updating learning rate to 0.0005868190901845114
+	iters: 100, epoch: 2 | loss: 0.1614036
+	speed: 8.8418s/iter; left time: 12970.8985s
+Epoch: 2 cost time: 159.22216820716858
+Epoch: 2, Steps: 174 | Train Loss: 0.1650883 Vali Loss: 0.2229787 Test Loss: 0.2845400
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.0002934095450922557
+	iters: 100, epoch: 3 | loss: 0.1267709
+	speed: 8.8467s/iter; left time: 11438.8259s
+Epoch: 3 cost time: 158.74135160446167
+Epoch: 3, Steps: 174 | Train Loss: 0.1376212 Vali Loss: 0.2397261 Test Loss: 0.3181372
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00014670477254612784
+	iters: 100, epoch: 4 | loss: 0.1099110
+	speed: 8.8560s/iter; left time: 9909.8632s
+Epoch: 4 cost time: 158.6644594669342
+Epoch: 4, Steps: 174 | Train Loss: 0.1166799 Vali Loss: 0.2477000 Test Loss: 0.3418684
+EarlyStopping counter: 3 out of 3
+Early stopping
+val 1407
+[I 2024-11-04 23:58:44,203] Trial 26 finished with value: 0.22222816944122314 and parameters: {'attention_type': 'prob', 'learning_rate': 0.0005868190901845114, 'd_model': 1024, 'n_heads': 16, 'd_layers': 5, 'dropout': 0.22955877882957726, 'batch_size': 64, 'label_len': 720, 'pred_len': 336}. Best is trial 13 with value: 0.17428986728191376.
+Best trial: {'attention_type': 'flow', 'learning_rate': 0.000733562260013673, 'd_model': 128, 'n_heads': 16, 'd_layers': 6, 'dropout': 0.28362834448114943, 'batch_size': 64, 'label_len': 720, 'pred_len': 336}
+Best validation loss: 0.17428986728191376
+Best trial setting: test_iTransformer_custom_ftMS_sl720_ll720_pl336_dm128_nh16_dl6_df2048_fc1_ebtimeF_dtFalse_attnflow_test_projection_13
+Use GPU: cuda:0
+Loading model from checkpoints/test_iTransformer_custom_ftMS_sl720_ll720_pl336_dm128_nh16_dl6_df2048_fc1_ebtimeF_dtFalse_attnflow_test_projection_13/checkpoint.pth
+>>>>>>>testing with best parameters: test_iTransformer_custom_ftMS_sl720_ll720_pl336_dm128_nh16_dl6_df2048_fc1_ebtimeF_dtFalse_attnprob_test_projection<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3149
+test shape: (3149, 1, 336, 1) (3149, 1, 336, 1)
+test shape: (3149, 336, 1) (3149, 336, 1)
+mse:0.3029375374317169, mae:0.44456055760383606

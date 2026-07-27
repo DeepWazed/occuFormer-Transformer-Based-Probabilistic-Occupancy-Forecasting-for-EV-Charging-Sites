@@ -1,0 +1,9 @@
+Sun Nov 17 05:46:45 PM CET 2024
+cluster
+/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch
+[I 2024-11-17 17:46:55,365] Using an existing study with name 'test_iTransformer_neighborhoodiTransformer' instead of creating a new one.
+Starting Optuna experiments
+Use CPU
+train 11139
+val 1023
+test 2765

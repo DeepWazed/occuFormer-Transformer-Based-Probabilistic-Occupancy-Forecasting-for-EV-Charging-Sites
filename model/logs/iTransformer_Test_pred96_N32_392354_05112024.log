@@ -1,0 +1,20 @@
+Tue Nov  5 03:49:41 PM CET 2024
+gpu-v100-4
+/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch
+[I 2024-11-05 15:49:47,255] Using an existing study with name 'test_iTransformer_neighborhoodiTransformerStudyAll' instead of creating a new one.
+[I 2024-11-05 15:49:47,398] Trial 5 pruned. 
+[I 2024-11-05 15:49:47,516] Trial 6 pruned. 
+[I 2024-11-05 15:49:47,637] Trial 7 pruned. 
+Starting Optuna experiments
+Traceback (most recent call last):
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/run.py", line 189, in <module>
+    print(f"Best trial: {study.best_trial.params}")
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/.venv/lib64/python3.9/site-packages/optuna/study/study.py", line 162, in best_trial
+    best_trial = self._storage.get_best_trial(self._study_id)
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/.venv/lib64/python3.9/site-packages/optuna/storages/_cached_storage.py", line 178, in get_best_trial
+    return self._backend.get_best_trial(study_id)
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/.venv/lib64/python3.9/site-packages/optuna/storages/_rdb/storage.py", line 923, in get_best_trial
+    trial_id = models.TrialModel.find_min_value_trial_id(study_id, 0, session)
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/.venv/lib64/python3.9/site-packages/optuna/storages/_rdb/models.py", line 237, in find_min_value_trial_id
+    raise ValueError(NOT_FOUND_MSG)
+ValueError: Record does not exist.

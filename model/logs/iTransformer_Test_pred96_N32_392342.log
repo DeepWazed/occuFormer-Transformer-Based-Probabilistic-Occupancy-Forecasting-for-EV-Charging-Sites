@@ -1,0 +1,7 @@
+Tue Nov  5 03:40:43 PM CET 2024
+gpu-v100-4
+/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch
+Traceback (most recent call last):
+  File "/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/run.py", line 4, in <module>
+    import optuna
+ModuleNotFoundError: No module named 'optuna'

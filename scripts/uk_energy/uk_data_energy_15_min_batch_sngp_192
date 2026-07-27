@@ -1,0 +1,78 @@
+#!/bin/bash
+#SBATCH --job-name=uk_data_energy192_experiment
+#SBATCH --output=uk_data_energy_experiment_%j.out
+#SBATCH --error=uk_data_energy_experiment_%j.err
+#SBATCH --output=/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch/logs/%x_%j_uk_data_15_minutes_occu.log
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --gres=gpu:1
+#SBATCH --mem=20GB
+#SBATCH --partition=main
+
+# Set base and script directories
+base_dir="/mnt/work/dkale/dkale_Colab/Tom_iTransformerPatch"
+script_dir="$base_dir"
+output_dir="$base_dir/logs"
+
+# Log file setup
+log_file="$output_dir/${SLURM_JOB_NAME}_${SLURM_JOB_ID}.log"
+exec &> $log_file
+ln -f $log_file "$output_dir/${SLURM_JOB_NAME}_${SLURM_JOB_ID}_$(date +%d%m%Y).log"
+
+# Print system information for debugging
+date; hostname; pwd
+
+# Change to script directory
+cd $script_dir
+
+# Run the Python script
+python run_sngp.py --is_training 1 \
+              --model_id uk_data_15_minutes_energy_192 \
+              --model iTransformer_sngp \
+              --data custom \
+              --root_path ./data/UK_Data/ \
+              --data_path energy_uk_quarterly.csv \
+              --features MS \
+              --target Total_KWh \
+              --freq 15min \
+              --checkpoints ./checkpoints/ \
+              --seq_len 192 \
+              --label_len 48 \
+              --pred_len 192 \
+              --enc_in 7 \
+              --dec_in 7 \
+              --c_out 1 \
+              --d_model 512 \
+              --n_heads 8 \
+              --e_layers 2 \
+              --d_layers 1 \
+              --d_ff 2048 \
+              --moving_avg 25 \
+              --factor 1 \
+              --distil \
+              --dropout 0.1 \
+              --embed timeF \
+              --activation gelu \
+              --num_workers 10 \
+              --itr 1 \
+              --train_epochs 10 \
+              --batch_size 32 \
+              --patience 3 \
+              --learning_rate 0.0001 \
+              --des test \
+              --loss MSE \
+              --lradj type1 \
+              --use_gpu True \
+              --gpu 0 \
+              --devices 0,1,2,3 \
+              --exp_name MTSF \
+              --channel_independence False \
+              --target_root_path ./data/electricity/ \
+              --target_data_path electricity.csv \
+              --efficient_training False \
+              --use_norm 1 \
+              --partial_start_index 0 \
+              --neighbors 8 \
+              --num_vars 5 \
+              --optuna_trials 20 \
+              --database_name uk_data_15_minutes_eng_24.db
